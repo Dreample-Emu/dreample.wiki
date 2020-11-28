@@ -12,6 +12,7 @@ A: By reporting bug issues, or making up ideas for the emulator. You can also pu
 
 
 ———
+
 Q: How did you come up with the name dreample?
 
 A: dream(cast) (ap)ple = dreample!
